@@ -1,4 +1,4 @@
-# Astro Photometry & Color Index Calculator
+# COSMETRY
 
 A modern, astronomy-themed Flask web app for calibrating star magnitudes and computing B–V color index.  
 Upload your star lists for B and V filters, provide reference stars and exposure times, and instantly download calibrated magnitudes and B–V index in Excel.
